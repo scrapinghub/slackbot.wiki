@@ -1,4 +1,4 @@
 Welcome to the slackbot wiki!
 
 
-See plugins at [Plugins]
+See a list of community-developed plugins at [[Plugins]]
