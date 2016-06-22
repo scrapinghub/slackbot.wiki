@@ -5,3 +5,7 @@ Installable via PIP:
 
 Manual installation:
 * [atlassianbot](https://github.com/gpailler/AtlassianBot) - Collection of slackbot plugins for Jira, Crucible, Bamboo
+* [gamebot](https://github.com/owocki/slack_gamebot) - A gamebot for Slack.  Gamebot has support for leaderboards, stats, and smack talking; it covers all the bases.
+* [emojibot](https://github.com/owocki/emojibot) - This is a bot that adds custom emojis your slack team; inline in Slack. 🤔👌 No more putzing around in your web browser. 💃🎉
+
+
