@@ -3,6 +3,7 @@ A list of plugins for slackbot:
 Installable via PIP:
 * [slackbotjira](https://github.com/kvarga/slackbotjira) - Listens for mentions of JIRA tickets in chat room and posts relevant information
 * [slack-zendesker](https://github.com/kotnik/slack-zendesker) - Listens for mentions of Zendesk tickets in chat room and posts relevant information
+* [botty_mcbotface](https://github.com/ColumbiaSC-Tech/botty_mcbotface) - General purpose suite of plugins, with some fun commands, and some more useful; table flipping, google calendar/search integrations and more.
 
 Manual installation:
 * [atlassianbot](https://github.com/gpailler/AtlassianBot) - Collection of slackbot plugins for Jira, Crucible, Bamboo
